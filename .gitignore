@@ -1,0 +1,33 @@
+# --- Node & package managers
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Build output
+frontend/dist/
+api/dist/
+
+# --- Environment files (secrets)
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+api/.env
+api/.env.*
+
+# --- Azure Functions (local only)
+api/local.settings.json
+
+# --- OS & editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
